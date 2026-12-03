@@ -335,8 +335,9 @@ Below is the standard structure, using **HR Onboarding Agent** as the reference 
 
 Apply the same structure to every new scenario, including persona-based Cowork agents:
 
-- Use a descriptive, hyphen-separated folder name ending in `-Agent`, following existing
-  scenario naming conventions. Keep the four numbered documents and `0.Resources/` together.
+- Use a descriptive, hyphen-separated folder name ending in `-Agent`, plus a harness suffix when
+  the scenario depends on one; see the [Scenario Naming Convention](#scenario-naming-convention).
+  Keep the four numbered documents and `0.Resources/` together.
 - Describe the business outcome, target users, capabilities, scope exclusions and measurable
   baseline in the overview. Link the reusable patterns used by the scenario.
 - Show the actual runtime, identity, source permissions, integrations, data flow and approval
@@ -355,6 +356,26 @@ Apply the same structure to every new scenario, including persona-based Cowork a
 Use [HR Onboarding](./HR-Onboarding-Agent/1.Overview.md) as the general reference and
 [Chief of Staff Cowork](./Chief-of-Staff-Cowork-Agent/1.Overview.md) for configuration-first
 Cowork delivery. The persona scenarios use that same model, not an exception to it.
+
+### Scenario Naming Convention
+
+Scenario names follow the repository [naming convention](../00-overview/README.md#naming-convention).
+Start with the agent scenario name, ending in `Agent`. If the scenario depends on a specific
+harness, add the official harness name at the end:
+
+| Element | Format | Example |
+|---------|--------|---------|
+| Title | `<Agent scenario name> with <Harness type>` | [Employee Self-Service Agent with Microsoft Copilot Harness](./Employee-Self-Service-Agent-Microsoft-Copilot-Harness/1.Overview.md) |
+| Folder | `<Agent-Scenario-Name>-<Harness-Type>/` | `Employee-Self-Service-Agent-Microsoft-Copilot-Harness/` |
+
+- Use `Microsoft Copilot Harness` or `Customer Conversation Harness`, not `GHCP` or the former
+  name `GitHub Copilot Harness`. Existing names that use these terms predate this convention.
+- Add no suffix for scenarios on the standard harness or for products without a harness choice,
+  such as the `-Cowork-Agent` scenarios.
+- A harness variant keeps the base scenario name and adds the suffix, so both folders sort
+  together: `Employee-Self-Service-Agent/` and `Employee-Self-Service-Agent-Microsoft-Copilot-Harness/`.
+- Use the same title in document headings, the folder tree, the catalogue below and links from
+  other documents.
 
 ---
 

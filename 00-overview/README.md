@@ -109,7 +109,7 @@ Use the harness types as named in [Harnesses in Copilot Studio](https://learn.mi
 | Scenario | HR Onboarding Agent with Microsoft Copilot Harness<br>`HR-Onboarding-Agent-Microsoft-Copilot-Harness/` | HR Onboarding Agent with GHCP Harness<br>`HR-Onboarding-Agent-GHCP/` (abbreviation) |
 | Scenario | Contract Review Agent with Microsoft Copilot Harness<br>`Contract-Review-Agent-Microsoft-Copilot-Harness/` | Contract Review with GitHub Copilot Harness<br>`Contract-Review-GitHub-Copilot-Harness-Agent/` (former name, harness in the middle) |
 | Scenario on the standard harness | HR Onboarding Agent<br>`HR-Onboarding-Agent/` | HR Onboarding Agent with Standard Harness (unnecessary suffix) |
-| Pattern | Adaptive Execution with Microsoft Copilot Harness<br>`Adaptive-Execution-Microsoft-Copilot-Harness/` | GitHub Copilot Harness Execution<br>`GitHub-Copilot-Harness-Execution/` (former name, harness first) |
+| Pattern | Document Generation with Microsoft Copilot Harness<br>`Document-Generation-Microsoft-Copilot-Harness/` | Microsoft Copilot Harness Document Generation<br>`Microsoft-Copilot-Harness-Document-Generation/` (harness first) |
 
 > 📌 **Note:** [Employee Self-Service Agent with Microsoft Copilot Harness](../01-scenarios/Employee-Self-Service-Agent-Microsoft-Copilot-Harness/1.Overview.md) already follows this convention. Existing names that use *GHCP* or *GitHub Copilot Harness* predate it and keep their current folder names and links until they're renamed.
 
