@@ -33,7 +33,7 @@ AI Agent Runbooks provides guidance across the following Microsoft AI platforms:
 
 | Platform | Description |
 |----------|-------------|
-| **Microsoft Copilot Studio** | Low-code platform for building, testing, and deploying conversational AI agents and copilots across Microsoft 365 and custom channels, including standard and GitHub Copilot harnesses |
+| **Microsoft Copilot Studio** | Low-code platform for building, testing, and deploying conversational AI agents and copilots across Microsoft 365 and custom channels; agents run on the standard, Microsoft Copilot, or Customer Conversation harness |
 | **Azure AI Foundry** | Enterprise-grade platform for building, evaluating, and deploying custom AI models and agent solutions using Azure OpenAI and Azure AI services |
 | **Microsoft 365 Copilot** | Native AI experience embedded in Microsoft 365 apps; extended through declarative agents and Copilot extensibility scenarios |
 
@@ -53,7 +53,7 @@ The repository organizes AI Agent scenarios by business domain and agent type. T
 | Legal Operations | [Contract Review with GitHub Copilot Harness](../01-scenarios/Contract-Review-GitHub-Copilot-Harness-Agent/1.Overview.md) | Copilot Studio reference design for evidence-linked contract comparison and approved fallback drafts, with mandatory qualified counsel review |
 | Compliance | [Compliance Self-Inspection Agent](../01-scenarios/Compliance-Self-Inspection-Agent/1.Overview.md) | Draft runbook for employee-initiated checks of their own OneDrive and Outlook content, personal attention ratings, and metadata-only completion reporting to Legal |
 
-See the [scenario catalog](../01-scenarios/README.md) for the complete current list. For adaptive execution inside Copilot Studio, see the [GitHub Copilot Harness Execution pattern](../02-patterns/GitHub-Copilot-Harness-Execution/GitHub-Copilot-Harness-Execution.md).
+See the [scenario catalog](../01-scenarios/README.md) for the complete current list. For adaptive execution inside Copilot Studio, see the [GitHub Copilot Harness Execution pattern](../02-patterns/GitHub-Copilot-Harness-Execution/GitHub-Copilot-Harness-Execution.md). Titles that use *GHCP* or *GitHub Copilot Harness* predate the [naming convention](#naming-convention).
 
 ---
 
@@ -75,6 +75,43 @@ ai-agent-runbooks/
 | `01-scenarios/` | End-to-end runbooks for specific AI Agent use cases | You want to build a specific agent |
 | `02-patterns/` | Technical building blocks: RAG patterns, multi-agent orchestration, Copilot Studio best practices | You need implementation patterns |
 | `03-references/` | Supplementary materials, external links, and reusable templates | You need reference materials |
+
+---
+
+## Naming Convention
+
+Agents built in Microsoft Copilot Studio run on a **harness**: the runtime between the model and the agent's configuration. The harness affects features, channels, and billing, so scenario and pattern names state it whenever the content depends on it. Apply this convention to new scenarios and patterns, and when you rename existing ones.
+
+| Content | Title | Folder name |
+|---------|-------|-------------|
+| Scenario (`01-scenarios/`) | `<Agent scenario name> with <Harness type>` | `<Agent-Scenario-Name>-<Harness-Type>/` |
+| Pattern (`02-patterns/`) | `<Pattern name> with <Harness type>` | `<Pattern-Name>-<Harness-Type>/` |
+
+Use the harness types as named in [Harnesses in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview) on Microsoft Learn:
+
+| Harness type (Microsoft Learn term) | Best for | Title suffix | Folder suffix |
+|-------------------------------------|----------|--------------|---------------|
+| Microsoft Copilot harness ([formerly GitHub Copilot harness](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/the-github-copilot-harness-in-copilot-studio-is-now-the-microsoft-copilot-harness/)) | Complex, multi-step business processes | `with Microsoft Copilot Harness` | `-Microsoft-Copilot-Harness` |
+| Customer Conversation harness | Customer-facing, contact-center-style scenarios over voice and chat | `with Customer Conversation Harness` | `-Customer-Conversation-Harness` |
+| Standard harness | Rule-based agents and structured conversations | None (default) | None |
+
+### Rules
+
+- **Name first, harness last.** Start with what the agent or pattern does, so the title is meaningful even without the suffix. Scenario names end in `Agent`, followed by the harness suffix.
+- **Official terms only.** Don't use abbreviations or former names, such as `GHCP` or `GitHub Copilot Harness`, in titles, folder names, or link text. In body text, use Microsoft Learn casing (*Microsoft Copilot harness*); mention the former name once if it helps search.
+- **Add a suffix only when the harness matters.** Omit it for the standard harness, for patterns that compare harnesses (such as `Copilot-Studio-Harness-Selection`), and for products without a harness choice, such as Microsoft 365 Copilot Cowork (`-Cowork-Agent`).
+- **One name everywhere.** Use the same title in document headings, README catalogs, and link text. The folder name uses the same words in Title-Case-With-Hyphens, without `with`.
+
+### Examples
+
+| Content | ✅ Use | ❌ Avoid |
+|---------|--------|---------|
+| Scenario | HR Onboarding Agent with Microsoft Copilot Harness<br>`HR-Onboarding-Agent-Microsoft-Copilot-Harness/` | HR Onboarding Agent with GHCP Harness<br>`HR-Onboarding-Agent-GHCP/` (abbreviation) |
+| Scenario | Contract Review Agent with Microsoft Copilot Harness<br>`Contract-Review-Agent-Microsoft-Copilot-Harness/` | Contract Review with GitHub Copilot Harness<br>`Contract-Review-GitHub-Copilot-Harness-Agent/` (former name, harness in the middle) |
+| Scenario on the standard harness | HR Onboarding Agent<br>`HR-Onboarding-Agent/` | HR Onboarding Agent with Standard Harness (unnecessary suffix) |
+| Pattern | Document Generation with Microsoft Copilot Harness<br>`Document-Generation-Microsoft-Copilot-Harness/` | Microsoft Copilot Harness Document Generation<br>`Microsoft-Copilot-Harness-Document-Generation/` (harness first) |
+
+> 📌 **Note:** [Employee Self-Service Agent with Microsoft Copilot Harness](../01-scenarios/Employee-Self-Service-Agent-Microsoft-Copilot-Harness/1.Overview.md) already follows this convention. Existing names that use *GHCP* or *GitHub Copilot Harness* predate it and keep their current folder names and links until they're renamed.
 
 ---
 

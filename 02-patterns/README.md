@@ -228,6 +228,28 @@ Use **Kebab-Case** (hyphens) for all pattern folder and file names:
 | `Enterprise-RAG-Pattern.md` | `EnterpriseRAGPattern.md` |
 | `Enterprise-RAG-Pattern-Runbook.md` | `enterprise_rag_runbook.md` |
 
+### Harness-Specific Patterns
+
+If a pattern depends on a specific harness, end its name with the official harness name, as
+defined in the repository [naming convention](../00-overview/README.md#naming-convention). The
+suffix is part of `[PatternName]`, so it also appears in both file names:
+
+| Element | Format |
+|---------|--------|
+| Title | `<Pattern name> with <Harness type>` |
+| Folder | `<Pattern-Name>-<Harness-Type>/` |
+| Files | `<Pattern-Name>-<Harness-Type>.md` and `<Pattern-Name>-<Harness-Type>-Runbook.md` |
+
+| ✅ Correct | ❌ Incorrect |
+|-----------|-------------|
+| `Document-Generation-Microsoft-Copilot-Harness/` | `Microsoft-Copilot-Harness-Document-Generation/` (harness first) |
+| `Document-Generation-Microsoft-Copilot-Harness-Runbook.md` | `Document-Generation-GHCP-Runbook.md` (abbreviation) |
+
+Patterns that compare harnesses or apply to any harness, such as
+[`Copilot-Studio-Harness-Selection/`](./Copilot-Studio-Harness-Selection/Copilot-Studio-Harness-Selection.md),
+take no suffix. Use the same title in the pattern overview heading and the **Currently Available
+Patterns** table. Existing pattern names that use `GitHub Copilot Harness` predate this convention.
+
 ---
 
 ## How to Add a New Pattern

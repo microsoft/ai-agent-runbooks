@@ -128,6 +128,50 @@
 
   <section class="section" style="padding-top:0">
     <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Harness naming</div>
+        <h2>Scenario first, harness last</h2>
+        <p class="muted">
+          Copilot Studio agents run on a harness, which affects features, channels and billing. When a scenario or
+          pattern depends on one, start with the scenario or pattern name and end with the official harness name from
+          <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview" target="_blank" rel="noopener">Microsoft Learn</a>:
+          <code>&lt;Agent scenario name&gt; with &lt;Harness type&gt;</code> for titles and
+          <code>&lt;Agent-Scenario-Name&gt;-&lt;Harness-Type&gt;/</code> for folders. Patterns use the same format.
+        </p>
+      </div>
+      <div class="anatomy">
+        <div class="anatomy-row"><code>Microsoft Copilot harness</code><span>Add <code>with Microsoft Copilot Harness</code> to the title and <code>-Microsoft-Copilot-Harness</code> to the folder. It was formerly the GitHub Copilot harness, so don't use GHCP or the former name.</span></div>
+        <div class="anatomy-row"><code>Customer Conversation harness</code><span>Add <code>with Customer Conversation Harness</code> to the title and <code>-Customer-Conversation-Harness</code> to the folder.</span></div>
+        <div class="anatomy-row"><code>Standard harness</code><span>No suffix. Patterns that compare harnesses and products without a harness choice, such as Microsoft 365 Copilot Cowork, take no suffix either.</span></div>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.15rem">
+        <div class="card">
+          <h3 style="color:var(--teal)">✅ Correct</h3>
+          <div class="anatomy" style="margin-top:.75rem">
+            <div class="anatomy-row"><code>Employee-Self-Service-Agent-Microsoft-Copilot-Harness/</code><span>Scenario folder</span></div>
+            <div class="anatomy-row"><code>Employee Self-Service Agent with Microsoft Copilot Harness</code><span>Scenario title</span></div>
+            <div class="anatomy-row"><code>Document-Generation-Microsoft-Copilot-Harness/</code><span>Pattern folder</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="color:var(--coral)">❌ Incorrect</h3>
+          <div class="anatomy" style="margin-top:.75rem">
+            <div class="anatomy-row"><code>Employee-Self-Service-Agent-GHCP/</code><span>Abbreviation</span></div>
+            <div class="anatomy-row"><code>Employee Self-Service Agent with GitHub Copilot Harness</code><span>Former name</span></div>
+            <div class="anatomy-row"><code>Microsoft-Copilot-Harness-Document-Generation/</code><span>Harness first</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:1.15rem">
+        Existing names that use GHCP or GitHub Copilot Harness predate this convention and keep their folder names until
+        they are renamed. Read the full
+        <a href="https://github.com/microsoft/ai-agent-runbooks/blob/main/00-overview/README.md#naming-convention" target="_blank" rel="noopener">naming convention</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
       <div class="cta">
         <div class="cta-grid">
           <div>
