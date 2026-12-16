@@ -1,0 +1,15 @@
+From: customer1@northwindvale.example
+To: intake@alderquay.example
+Date: Tue, 15 Dec 2026 10:01:00 +0000
+Message-ID: <demo-1@northwindvale.example>
+Subject: How can I download my invoice?
+Content-Type: text/plain; charset="us-ascii"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+We are currently preparing our monthly financial reconciliation and need to download copies of our previous invoices. Could you please explain where I can find them and whether it is possible to export individual line items?
+
+Thank you,
+John Smith
