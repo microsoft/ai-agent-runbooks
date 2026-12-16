@@ -1,0 +1,15 @@
+From: customer6@northwindvale.example
+To: intake@alderquay.example
+Date: Tue, 15 Dec 2026 10:06:00 +0000
+Message-ID: <demo-6@northwindvale.example>
+Subject: Can you confirm our actual activation date?
+Content-Type: text/plain; charset="us-ascii"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+Our additional seats are still marked Scheduled. Please check our order and confirm the exact activation date for our account.
+
+Thanks,
+Alex

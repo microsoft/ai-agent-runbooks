@@ -1,0 +1,15 @@
+From: customer3@northwindvale.example
+To: intake@alderquay.example
+Date: Tue, 15 Dec 2026 10:03:00 +0000
+Message-ID: <demo-3@northwindvale.example>
+Subject: Month-end closing issue
+Content-Type: text/plain; charset="us-ascii"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+Our finance team is trying to close the month, but several journals are stuck in Pending approval status. Where should we check the approval history, and what should we do if the assigned approver is on vacation?
+
+Best regards,
+Michael Brown
