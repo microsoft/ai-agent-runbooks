@@ -326,7 +326,7 @@ Configuration rollback does not undo arbitrary business transactions. Use an aut
 
 ## Official References
 
-Public product documentation checked on 2026-10-11. The [pattern overview](GitHub-Copilot-Harness-Execution.md#official-references) explains product capabilities versus custom controls.
+Public product documentation checked on 2026-10-11. The [pattern overview](Adaptive-Execution-Microsoft-Copilot-Harness.md#official-references) explains product capabilities versus custom controls.
 
 - [Start building](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-first-bot)
 - [Add an existing skill to an agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-add-existing)
@@ -348,4 +348,4 @@ Public product documentation checked on 2026-10-11. The [pattern overview](GitHu
 
 ## Navigation
 
-[Pattern Overview](GitHub-Copilot-Harness-Execution.md)
+[Pattern Overview](Adaptive-Execution-Microsoft-Copilot-Harness.md)

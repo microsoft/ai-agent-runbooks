@@ -77,7 +77,7 @@ class SearchIndexTests(unittest.TestCase):
         for category, items, ids in (
             ("scenarios", scenarios, (
                 "Compliance-Self-Inspection-Agent",
-                "Contract-Review-GitHub-Copilot-Harness-Agent",
+                "Contract-Review-Agent-Microsoft-Copilot-Harness",
                 "Agentic-Business-Process-Automation-Agent",
                 "Decision-Maker-Cowork-Agent",
                 "Force-Multiplier-Cowork-Agent",
@@ -93,7 +93,7 @@ class SearchIndexTests(unittest.TestCase):
                 "Service-Ops-Leader-Cowork-Agent",
             )),
             ("patterns", patterns, (
-                "GitHub-Copilot-Harness-Execution",
+                "Adaptive-Execution-Microsoft-Copilot-Harness",
                 "Cowork-Enablement",
                 "Cowork-Spending-Policies-and-Cost-Governance",
                 "Pilot-to-Scale-Validation-Gates",
