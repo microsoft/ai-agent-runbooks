@@ -1,4 +1,4 @@
-# AI Agent Runbooks — website
+# AI Agents Runbook — website
 
 A new front door for [`microsoft/ai-agent-runbooks`](https://github.com/microsoft/ai-agent-runbooks).
 Static, dependency-free and built to be the browsable catalogue for every runbook, pattern and

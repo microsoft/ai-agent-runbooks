@@ -1,12 +1,12 @@
-# What is AI Agent Runbooks?
+# What is AI Agents Runbook?
 
 ## Overview
 
-**AI Agent Runbooks** is an open, community-driven repository hosted on GitHub, designed to accelerate the delivery of production-ready AI Agent solutions built on Microsoft technologies.
+**AI Agents Runbook** is an open, community-driven repository hosted on GitHub, designed to accelerate the delivery of production-ready AI Agent solutions built on Microsoft technologies.
 
 This repository was born from real-world delivery experience across enterprise engagements where Microsoft Cloud Solution Architects and Technical Specialists identified a recurring need: structured, reusable, and validated guidance for building AI Agents at scale.
 
-Rather than starting from scratch on every engagement, AI Agent Runbooks packages proven delivery knowledge into a consistent, navigable format — so teams can focus on customization and business value, not on rediscovering foundational patterns.
+Rather than starting from scratch on every engagement, AI Agents Runbook packages proven delivery knowledge into a consistent, navigable format — so teams can focus on customization and business value, not on rediscovering foundational patterns.
 
 ---
 
@@ -29,7 +29,7 @@ Each runbook is purpose-built around a real-world business scenario and includes
 
 ## Supported Platforms
 
-AI Agent Runbooks provides guidance across the following Microsoft AI platforms:
+AI Agents Runbook provides guidance across the following Microsoft AI platforms:
 
 | Platform | Description |
 |----------|-------------|
@@ -46,14 +46,14 @@ The repository organizes AI Agent scenarios by business domain and agent type. T
 | Domain | Agent Name | Description |
 |--------|------------|-------------|
 | Human Resources | HR Onboarding Agent | Guides new employees through onboarding tasks, policy acknowledgments, and first-day workflows |
-| Human Resources | [HR Onboarding Agent with GHCP Harness](../01-scenarios/HR-Onboarding-Agent-GHCP/1.Overview.md) | Normal HR conversation, onboarding plans and connected user-mailbox replies using two GHCP skills and an Outlook workflow; development walkthrough with explicit operational limitations |
+| Human Resources | [HR Onboarding Agent with GHCP Harness](../01-scenarios/HR-Onboarding-Agent-Microsoft-Copilot-Harness/1.Overview.md) | Normal HR conversation, onboarding plans and connected user-mailbox replies using two GHCP skills and an Outlook workflow; development walkthrough with explicit operational limitations |
 | Human Resources / IT | [Employee Self-Service Agent with Microsoft Copilot Harness](../01-scenarios/Employee-Self-Service-Agent-Microsoft-Copilot-Harness/1.Overview.md) | SharePoint and ServiceNow knowledge plus nine own-record ServiceNow/Workday starter skills, including home-phone updates and standard time off; authoring blueprint, not a deployed integration |
-| IT Service Management | [IT Service Desk Insights Agent with GHCP Harness](../01-scenarios/IT-Service-Desk-Insights-Agent-GHCP/1.Overview.md) | Blueprint for knowledge-guided investigation and independently enabled ServiceNow incident actions, with optional Dynamics Customer Service handoff; skill definitions and proposed acceptance cases, not a tenant-tested agent |
-| Finance | [Autonomous Invoice Orchestration Agent with GHCP Harness](../01-scenarios/Autonomous-Invoice-Orchestration-Agent-GHCP/1.Overview.md) | Email-triggered PDF invoice extraction into Dataverse, then approval or Finance review, using one GHCP skill and two Workflows flows |
-| Legal Operations | [Contract Review with GitHub Copilot Harness](../01-scenarios/Contract-Review-GitHub-Copilot-Harness-Agent/1.Overview.md) | Copilot Studio reference design for evidence-linked contract comparison and approved fallback drafts, with mandatory qualified counsel review |
+| IT Service Management | [IT Service Desk Insights Agent with GHCP Harness](../01-scenarios/IT-Service-Desk-Insights-Agent-Microsoft-Copilot-Harness/1.Overview.md) | Blueprint for knowledge-guided investigation and independently enabled ServiceNow incident actions, with optional Dynamics Customer Service handoff; skill definitions and proposed acceptance cases, not a tenant-tested agent |
+| Finance | [Autonomous Invoice Orchestration Agent with GHCP Harness](../01-scenarios/Autonomous-Invoice-Orchestration-Agent-Microsoft-Copilot-Harness/1.Overview.md) | Email-triggered PDF invoice extraction into Dataverse, then approval or Finance review, using one GHCP skill and two Workflows flows |
+| Legal Operations | [Contract Review with GitHub Copilot Harness](../01-scenarios/Contract-Review-Agent-Microsoft-Copilot-Harness/1.Overview.md) | Copilot Studio reference design for evidence-linked contract comparison and approved fallback drafts, with mandatory qualified counsel review |
 | Compliance | [Compliance Self-Inspection Agent](../01-scenarios/Compliance-Self-Inspection-Agent/1.Overview.md) | Draft runbook for employee-initiated checks of their own OneDrive and Outlook content, personal attention ratings, and metadata-only completion reporting to Legal |
 
-See the [scenario catalog](../01-scenarios/README.md) for the complete current list. For adaptive execution inside Copilot Studio, see the [GitHub Copilot Harness Execution pattern](../02-patterns/GitHub-Copilot-Harness-Execution/GitHub-Copilot-Harness-Execution.md). Titles that use *GHCP* or *GitHub Copilot Harness* predate the [naming convention](#naming-convention).
+See the [scenario catalog](../01-scenarios/README.md) for the complete current list. For adaptive execution inside Copilot Studio, see the [GitHub Copilot Harness Execution pattern](../02-patterns/Adaptive-Execution-Microsoft-Copilot-Harness/Adaptive-Execution-Microsoft-Copilot-Harness.md). Titles that use *GHCP* or *GitHub Copilot Harness* predate the [naming convention](#naming-convention).
 
 ---
 
@@ -111,7 +111,7 @@ Use the harness types as named in [Harnesses in Copilot Studio](https://learn.mi
 | Scenario on the standard harness | HR Onboarding Agent<br>`HR-Onboarding-Agent/` | HR Onboarding Agent with Standard Harness (unnecessary suffix) |
 | Pattern | Document Generation with Microsoft Copilot Harness<br>`Document-Generation-Microsoft-Copilot-Harness/` | Microsoft Copilot Harness Document Generation<br>`Microsoft-Copilot-Harness-Document-Generation/` (harness first) |
 
-> 📌 **Note:** [Employee Self-Service Agent with Microsoft Copilot Harness](../01-scenarios/Employee-Self-Service-Agent-Microsoft-Copilot-Harness/1.Overview.md) already follows this convention. Existing names that use *GHCP* or *GitHub Copilot Harness* predate it and keep their current folder names and links until they're renamed.
+> 📌 **Note:** [Employee Self-Service Agent with Microsoft Copilot Harness](../01-scenarios/Employee-Self-Service-Agent-Microsoft-Copilot-Harness/1.Overview.md) and the other Microsoft Copilot harness scenarios and patterns follow this convention. Their folders were renamed from earlier names that used *GHCP* or *GitHub Copilot Harness*.
 
 ---
 

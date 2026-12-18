@@ -208,7 +208,7 @@ const SCENARIOS = [
     "type": "Compliance Risk Awareness / Employee Self-Inspection"
   },
   {
-    "id": "Contract-Review-GitHub-Copilot-Harness-Agent",
+    "id": "Contract-Review-Agent-Microsoft-Copilot-Harness",
     "title": "Contract Review with GitHub Copilot Harness",
     "icon": "⚖️",
     "desc": "Reference design for evidence-linked clause comparison and approved fallback drafts; authorized read-only tools, a reusable review skill, and mandatory qualified counsel review. No exported agent or executed acceptance evidence is included.",
@@ -327,7 +327,7 @@ const SCENARIOS = [
     "type": "Payment Approval Automation"
   },
   {
-    "id": "Autonomous-Invoice-Orchestration-Agent-GHCP",
+    "id": "Autonomous-Invoice-Orchestration-Agent-Microsoft-Copilot-Harness",
     "title": "Autonomous Invoice Orchestration Agent with GHCP Harness",
     "icon": "🧾",
     "desc": "Email-triggered PDF invoice extraction into Dataverse and a JSON review file, then approval or Finance review, using one skill and two Workflows flows. Implementation and tenant validation are required.",
@@ -636,7 +636,7 @@ const SCENARIOS = [
     "type": "Employee Self-Service (HR)"
   },
   {
-    "id": "HR-Onboarding-Agent-GHCP",
+    "id": "HR-Onboarding-Agent-Microsoft-Copilot-Harness",
     "title": "HR Onboarding Agent with GHCP Harness",
     "icon": "🧑‍💼",
     "desc": "Normal HR chat, onboarding plans and connected user-mailbox replies with two skills. Outlook sends the agent's HTML without per-message approval; development scope and limitations are documented.",
@@ -665,7 +665,7 @@ const SCENARIOS = [
     "type": "IT Service Management / Employee Support"
   },
   {
-    "id": "IT-Service-Desk-Insights-Agent-GHCP",
+    "id": "IT-Service-Desk-Insights-Agent-Microsoft-Copilot-Harness",
     "title": "IT Service Desk Insights Agent with GHCP Harness",
     "icon": "🎫",
     "desc": "Blueprint for knowledge-guided investigation and independently enabled ServiceNow incident actions, with requester-only closure and optional Dynamics Customer Service handoff. Includes twelve instruction-only skills and acceptance guidance; no deployable package or tenant-tested implementation.",
@@ -775,7 +775,7 @@ const PATTERNS = [
     "theme": "Delivery & Deployment"
   },
   {
-    "id": "GitHub-Copilot-Harness-Execution",
+    "id": "Adaptive-Execution-Microsoft-Copilot-Harness",
     "title": "GitHub Copilot Harness Execution",
     "icon": "🧰",
     "desc": "Adaptive planning, knowledge, tools, skills, and Hooks inside Copilot Studio; independent backend authorization, exact-version human approvals, idempotency, and controlled consequential workflows. Includes a separate implementation runbook.",
@@ -787,7 +787,7 @@ const PATTERNS = [
       "Workflows"
     ],
     "status": "Available",
-    "file": "GitHub-Copilot-Harness-Execution/GitHub-Copilot-Harness-Execution.md",
+    "file": "Adaptive-Execution-Microsoft-Copilot-Harness/Adaptive-Execution-Microsoft-Copilot-Harness.md",
     "theme": "Architecture & Design"
   },
   {

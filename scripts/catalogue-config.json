@@ -51,7 +51,7 @@
     "Compliance-Self-Inspection-Agent": {
       "icon": "🛡️"
     },
-    "Contract-Review-GitHub-Copilot-Harness-Agent": {
+    "Contract-Review-Agent-Microsoft-Copilot-Harness": {
       "icon": "⚖️"
     },
     "Chief-of-Staff-Cowork-Agent": {
@@ -82,7 +82,7 @@
       "title": "Autonomous Invoice Orchestration Agent",
       "icon": "🧾"
     },
-    "Autonomous-Invoice-Orchestration-Agent-GHCP": {
+    "Autonomous-Invoice-Orchestration-Agent-Microsoft-Copilot-Harness": {
       "title": "Autonomous Invoice Orchestration Agent with GHCP Harness",
       "icon": "🧾"
     },
@@ -166,7 +166,7 @@
       "title": "HR Onboarding Agent",
       "icon": "🧑‍💼"
     },
-    "HR-Onboarding-Agent-GHCP": {
+    "HR-Onboarding-Agent-Microsoft-Copilot-Harness": {
       "title": "HR Onboarding Agent with GHCP Harness",
       "icon": "🧑‍💼"
     },
@@ -174,7 +174,7 @@
       "title": "IT Service Desk Insights Agent",
       "icon": "🎫"
     },
-    "IT-Service-Desk-Insights-Agent-GHCP": {
+    "IT-Service-Desk-Insights-Agent-Microsoft-Copilot-Harness": {
       "title": "IT Service Desk Insights Agent with GHCP Harness",
       "icon": "🎫"
     },
@@ -206,7 +206,7 @@
       "icon": "🧭",
       "theme": "Delivery & Deployment"
     },
-    "GitHub-Copilot-Harness-Execution": {
+    "Adaptive-Execution-Microsoft-Copilot-Harness": {
       "icon": "🧰",
       "theme": "Architecture & Design"
     },

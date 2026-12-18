@@ -72,7 +72,7 @@ The sandbox is governed by Copilot Studio; the diagram doesn't assert a tenant-o
 
 ## Agent Building Blocks
 
-![Agent building blocks showing users, agent instructions and model, knowledge, tools, skills, and workflows](../../01-scenarios/Contract-Review-GitHub-Copilot-Harness-Agent/0.Resources/harness-agent-building-blocks.png)
+![Agent building blocks showing users, agent instructions and model, knowledge, tools, skills, and workflows](../../01-scenarios/Contract-Review-Agent-Microsoft-Copilot-Harness/0.Resources/harness-agent-building-blocks.png)
 
 Use the figure to distinguish the model's reasoning from harness orchestration and the resources configured by the builder. Workflows can be exposed as tools, but an invocation doesn't itself grant approval or bypass backend checks. The illustrative channels and components must still be validated for the target environment.
 
@@ -151,7 +151,7 @@ Record reviewer identity, artifact version or hash, permitted action, destinatio
 
 Modified artifacts invalidate approval. Recheck authorization and relevant source versions before committing.
 
-Native [Request for information](https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information) supports Outlook requests to same-tenant reviewers and uses the first response only. It isn't automatic all-reviewers approval. A human response must still pass the [custom approval/action-record checks](GitHub-Copilot-Harness-Execution-Runbook.md#custom-approval-and-action-records).
+Native [Request for information](https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information) supports Outlook requests to same-tenant reviewers and uses the first response only. It isn't automatic all-reviewers approval. A human response must still pass the [custom approval/action-record checks](Adaptive-Execution-Microsoft-Copilot-Harness-Runbook.md#custom-approval-and-action-records).
 
 ### Bound adaptation
 
@@ -159,7 +159,7 @@ Implement limits for calls, elapsed time, and retries.
 
 Retry recoverable failures only. Stop or escalate on missing authorization, unresolved source conflicts, exhausted limits, or invalid inputs.
 
-For native [Hooks](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/hooks-overview), **Pre tool use** can deny a tool call; **Error** and **After tool failure** have different response fields. A failed or timed-out Hook lets the agent continue. Keep important limits and action gates independently enforced; see the [event contracts and enforcement split](GitHub-Copilot-Harness-Execution-Runbook.md#native-hooks-and-independent-enforcement).
+For native [Hooks](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/hooks-overview), **Pre tool use** can deny a tool call; **Error** and **After tool failure** have different response fields. A failed or timed-out Hook lets the agent continue. Keep important limits and action gates independently enforced; see the [event contracts and enforcement split](Adaptive-Execution-Microsoft-Copilot-Harness-Runbook.md#native-hooks-and-independent-enforcement).
 
 ### Treat retrieved content as data
 
@@ -267,8 +267,8 @@ Public product documentation checked on 2026-10-11. Custom schemas, diagrams, th
 
 ## Related Guidance
 
-- [Execution Runbook](GitHub-Copilot-Harness-Execution-Runbook.md)
-- [Contract Review Scenario](../../01-scenarios/Contract-Review-GitHub-Copilot-Harness-Agent/1.Overview.md)
+- [Execution Runbook](Adaptive-Execution-Microsoft-Copilot-Harness-Runbook.md)
+- [Contract Review Scenario](../../01-scenarios/Contract-Review-Agent-Microsoft-Copilot-Harness/1.Overview.md)
 - [Human-in-the-Loop Review and Approval](https://github.com/microsoft/ai-agent-runbooks/blob/main/02-patterns/Human-in-the-Loop-Review-and-Approval/Human-in-the-Loop-Review-and-Approval.md)
 - [MCP Server Integration](https://github.com/microsoft/ai-agent-runbooks/blob/main/02-patterns/MCP-Server-Integration/MCP-Server-Integration.md)
 
