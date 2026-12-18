@@ -1,10 +1,10 @@
-# 🤖 AI Agent Runbooks
+# 🤖 AI Agents Runbook
 
-Welcome to **AI Agent Runbooks** — your go-to hub for building and deploying production-ready AI Agent solutions on Microsoft platforms. This repository provides structured runbooks, proven technical patterns, and real-world scenarios to accelerate your AI Agent delivery with confidence.
+Welcome to **AI Agents Runbook** — your go-to hub for building and deploying production-ready AI Agent solutions on Microsoft platforms. This repository provides structured runbooks, proven technical patterns, and real-world scenarios to accelerate your AI Agent delivery with confidence.
 
-## What is AI Agent Runbooks?
+## What is AI Agents Runbook?
 
-**AI Agent Runbooks** is an open, community-driven repository that provides hands-on implementation guides, validated technical patterns, and ready-to-use scenario blueprints for building enterprise-grade AI Agents using Microsoft technologies — including **Copilot Studio**, **Azure AI Foundry**, and **Microsoft 365 Copilot**.
+**AI Agents Runbook** is an open, community-driven repository that provides hands-on implementation guides, validated technical patterns, and ready-to-use scenario blueprints for building enterprise-grade AI Agents using Microsoft technologies — including **Copilot Studio**, **Azure AI Foundry**, and **Microsoft 365 Copilot**.
 
 Whether you're building your first agent or scaling across multiple business domains, this repository gives you the structure and guidance to deliver faster and smarter.
 

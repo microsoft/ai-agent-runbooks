@@ -1,12 +1,12 @@
-# What is AI Agent Runbooks?
+# What is AI Agents Runbook?
 
 ## Overview
 
-**AI Agent Runbooks** is an open, community-driven repository hosted on GitHub, designed to accelerate the delivery of production-ready AI Agent solutions built on Microsoft technologies.
+**AI Agents Runbook** is an open, community-driven repository hosted on GitHub, designed to accelerate the delivery of production-ready AI Agent solutions built on Microsoft technologies.
 
 This repository was born from real-world delivery experience across enterprise engagements where Microsoft Cloud Solution Architects and Technical Specialists identified a recurring need: structured, reusable, and validated guidance for building AI Agents at scale.
 
-Rather than starting from scratch on every engagement, AI Agent Runbooks packages proven delivery knowledge into a consistent, navigable format — so teams can focus on customization and business value, not on rediscovering foundational patterns.
+Rather than starting from scratch on every engagement, AI Agents Runbook packages proven delivery knowledge into a consistent, navigable format — so teams can focus on customization and business value, not on rediscovering foundational patterns.
 
 ---
 
@@ -29,7 +29,7 @@ Each runbook is purpose-built around a real-world business scenario and includes
 
 ## Supported Platforms
 
-AI Agent Runbooks provides guidance across the following Microsoft AI platforms:
+AI Agents Runbook provides guidance across the following Microsoft AI platforms:
 
 | Platform | Description |
 |----------|-------------|

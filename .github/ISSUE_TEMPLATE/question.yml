@@ -8,7 +8,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Have a question about AI Agent Runbooks? We're happy to help! 
+        Have a question about AI Agents Runbook? We're happy to help! 
         Please provide as much context as possible so we can give you the best answer.
 
   - type: dropdown

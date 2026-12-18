@@ -1,5 +1,5 @@
 /* =============================================================
-   AI Agent Runbooks — behaviour
+   AI Agents Runbook — behaviour
    Theme, navigation, catalogue filters, and site-wide search.
    ============================================================= */
 
